@@ -1,21 +1,27 @@
 **[Home](Home)**
 
-**[Walkthrough](Walkthrough)**
-1. [Open the example](Walkthrough#1-open-the-example)
-2. [Set how often cases arrive](Walkthrough#2-set-how-often-cases-arrive)
-3. [Set times and roles for tasks](Walkthrough#3-set-times-and-roles-for-tasks)
-4. [Set branch probabilities](Walkthrough#4-set-branch-probabilities)
-5. [People, costs and working hours](Walkthrough#5-people-costs-and-working-hours)
-6. [Create a scenario](Walkthrough#6-create-a-scenario)
-7. [Run the simulation and read the results](Walkthrough#7-run-the-simulation-and-read-the-results)
-8. [Watch the playback](Walkthrough#8-watch-the-playback)
-9. [Compare scenarios](Walkthrough#9-compare-scenarios)
-10. [Save, export and import](Walkthrough#10-save-export-and-import)
+**Start**
+- [Getting started](Getting-started)
 
-**[Camunda Modeler plugin](Camunda-Modeler-plugin)**
+**Set up**
+- [Arrivals and demand](Arrivals)
+- [Tasks and working times](Tasks)
+- [Branch probabilities](Branches)
+- [People and working hours](People-and-working-hours)
+- [Scenarios](Scenarios)
 
-**[Reference](Reference)**
+**Run and understand**
+- [Results](Results)
+- [Playback](Playback)
+- [Comparing and reports](Comparing-and-reports)
+- [Concepts](Concepts)
 
-**[Credits and licences](Credits-and-licences)**
+**More**
+- [Files](Files)
+- [Camunda Modeler plugin](Camunda-Modeler-plugin)
+- [Reference](Reference)
+- [Troubleshooting](Troubleshooting)
+- [Credits and licences](Credits-and-licences)
+- [Development](Development)
 
-**[Development](Development)**
+**[Open the app](https://bitsparkcode.github.io/process-simulator/)**
