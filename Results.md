@@ -63,7 +63,7 @@ Why 85 %: see [utilisation](Concepts#utilisation) and [queues near 100 %](Concep
 
 <img src="images/results-money.png" alt="Money" width="460">
 
-Revenue comes from the **Revenue per run** of tasks, staff cost from **Cost / h** of the roles. **Revenue minus staff cost** is a simple margin; it ignores rent, material and everything else not modelled. **Cost per case** adds the cost of working time and fixed costs per run.
+Revenue comes from the **Revenue per run** of tasks, staff cost from **Cost / h** of the roles. **Revenue minus staff cost** is a simple margin; it ignores rent, material and everything else not modelled. **Cost per case** adds the cost of working time and the costs per run.
 
 ---
 

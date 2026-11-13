@@ -15,8 +15,8 @@ With nothing selected, scroll to **People and systems**.
 | **1** | Name | The role, for example Cashier or Claims handler. Lane names are suggested as roles. |
 | **2** | People | How many people of this role work at the same time. Use **+** and **−**. |
 | **3** | Cost / h | Hourly cost of one person. Used for the staff cost in the results. |
-| **4** | Works | The timetable of this role. |
-| **5** | Working hours | Opens the list of timetables. |
+| **4** | Works | The working-hours calendar of this role. |
+| **5** | Working hours | Opens the list of calendars. |
 
 **+ Add role** adds a role. Assign it to tasks under **Done by** in the [task settings](Tasks).
 
@@ -26,7 +26,7 @@ With nothing selected, scroll to **People and systems**.
 
 <img src="images/working-hours.png" alt="Working hours" width="380">
 
-A timetable says on which days and between which times a role works, for example "Office hours (Mon-Fri 9-17)" or "Around the clock (24/7)". Outside working hours nobody starts a new task and work in progress pauses until the next shift. Cases keep arriving, so queues can build up overnight.
+A calendar says on which days and between which times a role works, for example "Office hours (Mon-Fri 9-17)" or "Around the clock (24/7)". Outside working hours nobody starts a new task and work in progress pauses until the next shift. Cases keep arriving, so queues can build up overnight.
 
 ---
 

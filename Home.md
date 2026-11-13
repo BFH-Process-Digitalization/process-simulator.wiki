@@ -13,7 +13,7 @@ Process Simulator shows how a business process behaves over time. Draw or open a
 - [Arrivals and demand](Arrivals): how often new cases arrive and how long to simulate.
 - [Tasks and working times](Tasks): who does a task, how long it takes, costs and queue limits.
 - [Branch probabilities](Branches): which way cases go at a gateway.
-- [People and working hours](People-and-working-hours): roles, headcount, hourly cost and timetables.
+- [People and working hours](People-and-working-hours): roles, headcount, hourly cost and calendars.
 - [Scenarios](Scenarios): what-if variants that change only what is different.
 
 ## Run and understand
