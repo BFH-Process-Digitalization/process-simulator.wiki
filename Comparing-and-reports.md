@@ -19,6 +19,8 @@ Click **Run all**, then scroll to **Scenarios side by side** at the bottom of th
 
 **How changes are shown:** most figures show the change in percent of the Baseline. Counts (cases, people) show the difference, for example `+26`. Money figures whose Baseline is zero or negative also show the difference, for example `+CHF 96.96`, because a percentage of a negative number is meaningless.
 
+**What is significant:** with more than one run per scenario, changes come from a paired comparison over the replications (run *i* of the scenario against run *i* of the Baseline, same random numbers on both sides). A change whose 95 % interval still contains zero is marked **n.s.** (not significant). See [Statistics](Statistics).
+
 ---
 
 ## Export a report
@@ -44,4 +46,4 @@ The other buttons export **Results (CSV)** and the simulated event log as **CSV*
 
 ---
 
-**Previous:** [Playback](Playback) · **Next:** [Concepts](Concepts)
+**Previous:** [Playback](Playback) · **Next:** [Value stream](Value-stream)

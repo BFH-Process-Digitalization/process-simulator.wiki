@@ -36,9 +36,12 @@ A calendar says on which days and between which times a role works, for example 
 
 | | Setting | What it means |
 |---|---|---|
-| **1** | Warm-up | Leaves out the first and last cases from the results, as a share of all cases. Use it when the start of the day, with an empty shop, should not count. |
-| **2** | Currency | Used for all money figures. |
-| **3** | Random seed | The starting point for all random draws. Same seed, same result. |
+| **1** | Runs per scenario | How many times each scenario is simulated (default 10 for a new scenario). Run *i* of every scenario uses the same random numbers. |
+| **2** | Warm-up | Hours at the start that are left out of the statistics, so an empty shop filling up does not count. |
+| **3** | Currency | Used for all money figures. |
+| **4** | Random seed | The starting point for all random draws. Same seed, same result. |
+
+Details: [Statistics](Statistics).
 
 Why warm-up and seeds matter: [Concepts](Concepts#one-run-is-one-random-day).
 

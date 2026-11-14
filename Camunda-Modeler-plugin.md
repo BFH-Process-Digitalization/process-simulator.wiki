@@ -8,7 +8,7 @@ The simulator is also available as a plugin for the desktop [Camunda Modeler](ht
 
 ## Install
 
-1. Download [process-simulator-camunda-plugin.zip](https://bitsparkcode.github.io/process-simulator/process-simulator-camunda-plugin.zip) and unzip it. You get a folder called `process-simulator`.
+1. Download [process-simulator-camunda-plugin.zip](https://bfh-process-digitalization.github.io/process-simulator/process-simulator-camunda-plugin.zip) and unzip it. You get a folder called `process-simulator`.
 2. Move that folder into the `resources/plugins` folder of Camunda Modeler. Create the folder if it does not exist:
 
    | System | Folder |
@@ -42,4 +42,4 @@ Scenarios are saved inside the `.bpmn` file when you save in Camunda Modeler (Ct
 
 ---
 
-**Previous:** [Files](Files) · **Next:** [Reference](Reference)
+**Previous:** [Files](Files) · **Next:** [Command line](Command-line)

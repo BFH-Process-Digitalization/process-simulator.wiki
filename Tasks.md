@@ -22,8 +22,9 @@ Click a task in the diagram. Its settings appear in the panel on the right.
 |---|---|---|
 | **1** | Done by | The role that does the task, with the number of people in brackets. Choose **Nobody** for automated steps; these never wait. |
 | **2** | Working time | How long one run of the task takes. Choose a distribution, a unit and its values. The line below shows the typical value and the range 9 in 10 runs fall into. |
-| **3** | Cost / Revenue per run | Money spent or earned each time the task runs, e.g. material cost or the price of a drink. |
-| **4** | Queue limit | What happens when the queue is long. **Cases always wait their turn**, or **Cases leave when more than ... wait**, e.g. customers who walk out. |
+| **3** | Value for the customer | Lean classification for the [value stream](Value-stream): value-adding, business value-adding, or waste. Leave unclassified if you do not use the value stream. |
+| **4** | Cost / Revenue per run | Money spent or earned each time the task runs, e.g. material cost or the price of a drink. |
+| **5** | Queue limit | What happens when the queue is long. **Cases always wait their turn**, or **Cases leave when more than ... wait**, e.g. customers who walk out. |
 
 ---
 

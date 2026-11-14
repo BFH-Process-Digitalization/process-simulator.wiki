@@ -14,6 +14,22 @@
 
 Sampled times are never negative. Formulas and examples: [Concepts](Concepts#distributions).
 
+## Task parameters
+
+Settings you can give a task (click it in Simulate mode). All times are stored in seconds; the unit you pick is only for display.
+
+| Parameter | What it does |
+|---|---|
+| Who does it | The role (resource) that performs the task. |
+| Working time | Distribution of the time one run takes. |
+| Value for the customer | Lean class for the [value stream](Value-stream): Value-adding, Business value-adding, Waste, or Not classified. |
+| Fixed cost per run | Money spent each time the task runs (in the scenario currency). |
+| Revenue per run | Money earned each time the task completes. |
+| Queue limit | *Cases leave when more than ... wait*: cases arriving at a fuller queue leave without service. |
+| Number of instances | Multi-instance tasks: how many instances run (parallel or sequential per the BPMN marker). |
+| Repeated in ... % of runs | Loops: probability that the activity runs again after completing. |
+| Happens in ... % of runs | Boundary events (except timers): probability that the event occurs during the activity. |
+
 ## Random seed
 
 The random seed is the starting point for all random draws: arrival gaps, task times and which path a case takes. The same seed always gives the same result, so differences between scenarios come from your changes and not from luck. A different seed gives a different random day.
@@ -61,4 +77,4 @@ Green is better, red is worse, grey is neither. Utilisation above 85 % is shown 
 
 ---
 
-**Previous:** [Camunda Modeler plugin](Camunda-Modeler-plugin) · **Next:** [Troubleshooting](Troubleshooting)
+**Previous:** [Command line](Command-line) · **Next:** [Troubleshooting](Troubleshooting)

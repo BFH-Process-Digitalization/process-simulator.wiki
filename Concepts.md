@@ -143,4 +143,4 @@ A simulation run draws random arrivals and times. Another seed gives another day
 
 ---
 
-**Previous:** [Comparing and reports](Comparing-and-reports) · **Next:** [Files](Files)
+**Previous:** [Statistics](Statistics) · **Next:** [Files](Files)
